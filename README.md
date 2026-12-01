@@ -7,12 +7,12 @@ Repositório da Web: _colocar o link do repositório da aplicação Web_
 
 ## Integrantes
 
-| Nome | Responsabilidade |
+| Nome | RA |
 |------|------------------|
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
+| _Guilherme Souza Dos Santos_ | _172511565_ |
+| _Cauã Dolatto Grinfelder_ | _1725110677_ |
+| _Caio Luan de Camargo_ | _172514862_ |
+| _Maximus Seabra Toledo_ | _1725110650_ |
 
 ## Tecnologias
 
